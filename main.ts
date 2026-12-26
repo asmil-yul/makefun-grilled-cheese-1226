@@ -71,4 +71,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} of ${LIMIT} chars, Parmesan crust lacy, cheese to the edges)`);
+console.log(`(${ENTRY.length} of ${LIMIT} chars, lacy Parmesan crust, cheese right to the edges)`);
